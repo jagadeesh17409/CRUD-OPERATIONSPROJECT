@@ -1,0 +1,123 @@
+body {
+  background-color: 	#343434;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  min-height: 100vh;         /* full viewport height */
+}
+
+.form-card1 {
+  background-image: linear-gradient(163deg, #64ffda 0%, #64ffda 100%);
+  border-radius: 22px;
+  transition: all 0.3s;
+  width: 400px;
+  min-height: 600px; /* flexible height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-card1:hover {
+  box-shadow: 0px 0px 30px 1px rgba(100, 255, 218, 0.3);
+}
+
+.form-card2 {
+  border-radius: 0;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.form-card2:hover {
+  transform: scale(0.98);
+  border-radius: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 2em;
+  background-color: #1a1717;
+  border-radius: 20px;
+  width: 100%;
+}
+
+.form-heading {
+  text-align: center;
+  font-weight: 700;
+  color: #dffaf4;
+  font-size: 1.3em;
+}
+
+.form-field {
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  padding: 0.6em;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: #171717;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #ccd6f6;
+  padding-inline: 1em;
+}
+
+.sendMessage-btn {
+  cursor: pointer;
+  padding: 1em;
+  border-radius: 10px;
+  border: none;
+  background-color: transparent;
+  color: #64ffda;
+  font-weight: bold;
+  outline: 1px solid #64ffda;
+  transition: all ease-in-out 0.3s;
+}
+
+.sendMessage-btn:hover {
+  background-color: rgb(133, 133, 223);
+  color: #000;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+/* 🔹 Responsive Styling */
+@media (max-width: 768px) {
+  .form-card1 {
+    width: 90%;       /* shrink on tablets */
+    min-height: auto; /* let height grow with content */
+  }
+
+  .form {
+    padding: 1.5em;
+  }
+
+  .form-heading {
+    font-size: 1.1em;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-card1 {
+    width: 95%;       /* almost full width on mobile */
+    min-height: auto;
+  }
+
+  .form-heading {
+    font-size: 1em;
+  }
+
+  .sendMessage-btn {
+    padding: 0.8em;
+    font-size: 0.9em;
+  }
+}

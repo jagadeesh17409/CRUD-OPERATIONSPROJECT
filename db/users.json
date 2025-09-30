@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "name": "jagadeesh",
+      "id": "1",
+      "phone": "6303656793",
+      "email": "jagadeesh@gmail.com",
+      "website": "excelr.com",
+      "address": "manchirevula",
+      "company": "excelr"
+    },
+    {
+      "name": "ashok",
+      "id": "2",
+      "phone": "9876543211",
+      "email": "ashok@gmail.com",
+      "website": "excelr.com",
+      "address": "durgam",
+      "company": "excelrr"
+    },
+    {
+      "id": "3",
+      "name": "venkat",
+      "phone": "6876291781",
+      "email": "venkat@gmail.com",
+      "website": "excelr.com",
+      "address": "mehandipatnam",
+      "company": "excelr.com"
+    },
+    {
+      "id": "5",
+      "name": "jskios",
+      "phone": "0987654321",
+      "email": "ddih@gmail.com",
+      "website": "xlr",
+      "address": "vsdih",
+      "company": "bdhdui"
+    },
+    {
+      "name": "bdcjens",
+      "id": "6",
+      "phone": "12334567899",
+      "email": "fjiojiov@gmail.com",
+      "website": "vshdb",
+      "address": "kjwdjd",
+      "company": "jhebid"
+    }
+  ]
+}
